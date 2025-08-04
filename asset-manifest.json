@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "/Landing-Page2/static/css/main.a8f28c69.css",
+    "main.js": "/Landing-Page2/static/js/main.31919d1d.js",
+    "static/js/453.ed3810f9.chunk.js": "/Landing-Page2/static/js/453.ed3810f9.chunk.js",
+    "static/media/sean-oulashin-KMn4VEeEPR8-unsplash 1.png": "/Landing-Page2/static/media/sean-oulashin-KMn4VEeEPR8-unsplash 1.17f820ed5457bfd2f100.png",
+    "static/media/drone-view-of-exotic-beach-resort-in-coastal-area-2021-09-28-00-55-42-utc 1.png": "/Landing-Page2/static/media/drone-view-of-exotic-beach-resort-in-coastal-area-2021-09-28-00-55-42-utc 1.ad88f71776774de071ce.png",
+    "static/media/Azha Final Colored Masterplan 2.png": "/Landing-Page2/static/media/Azha Final Colored Masterplan 2.86b7afa44396b0dd8179.png",
+    "static/media/Rectangle 84.png": "/Landing-Page2/static/media/Rectangle 84.9eb5a930742772258c2c.png",
+    "static/media/Rectangle 85.png": "/Landing-Page2/static/media/Rectangle 85.28619a75488539e3d294.png",
+    "static/media/Rectangle 86 (1).png": "/Landing-Page2/static/media/Rectangle 86 (1).c42c3a6e444f72134ea6.png",
+    "static/media/Rectangle 83.png": "/Landing-Page2/static/media/Rectangle 83.a98f053948c1a7048cb8.png",
+    "static/media/Image 46 1.png": "/Landing-Page2/static/media/Image 46 1.fdc366bf86f3480115bd.png",
+    "static/media/Rectangle 128.png": "/Landing-Page2/static/media/Rectangle 128.13bde8cac327c506d662.png",
+    "static/media/298916571___n 1.png": "/Landing-Page2/static/media/298916571_5654607117903280_939505621170914142_n 1.5799a8e9c3485b9d68bb.png",
+    "static/media/image 1.png": "/Landing-Page2/static/media/image 1.1ab9312305b627da3727.png",
+    "static/media/Rectangle 105.png": "/Landing-Page2/static/media/Rectangle 105.9f9308861b0807cf9f1e.png",
+    "static/media/Background Lines.png": "/Landing-Page2/static/media/Background Lines.c4d9936ac5734aed5c82.png",
+    "static/media/Rectangle 102.png": "/Landing-Page2/static/media/Rectangle 102.ce8f2e1c34f6086337af.png",
+    "static/media/Frame (2).png": "/Landing-Page2/static/media/Frame (2).2e19c717d30fbe7a5d87.png",
+    "static/media/Vector (2).png": "/Landing-Page2/static/media/Vector (2).e18a64f063ebc4f67399.png",
+    "static/media/Frame 147 (1).png": "/Landing-Page2/static/media/Frame 147 (1).5c8e98d4466d081061c0.png",
+    "static/media/Frame (4).png": "/Landing-Page2/static/media/Frame (4).7d3c8073704e715deb95.png",
+    "index.html": "/Landing-Page2/index.html",
+    "main.a8f28c69.css.map": "/Landing-Page2/static/css/main.a8f28c69.css.map",
+    "main.31919d1d.js.map": "/Landing-Page2/static/js/main.31919d1d.js.map",
+    "453.ed3810f9.chunk.js.map": "/Landing-Page2/static/js/453.ed3810f9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a8f28c69.css",
+    "static/js/main.31919d1d.js"
+  ]
+}
