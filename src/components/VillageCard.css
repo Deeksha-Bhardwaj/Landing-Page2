@@ -1,0 +1,48 @@
+.village-card {
+    position: relative;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+    
+}
+
+.village-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.village-text {
+    position: absolute;
+    top: 10px;
+    left: 160px;
+    margin: 20px;
+    padding: 20px;
+}
+
+.village-text h3 {
+    font-family:Pier Sans ;
+    font-size: 40px;
+    margin: 10px;
+}
+
+#t{
+font-family: Pier Sans;
+font-size: 20px;
+font-weight: 300;
+line-height: 10px;
+letter-spacing: 0.12em;
+padding: 0px;
+opacity: 0.6;
+}
+
+#y{
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    background-color: #085565;
+    color: white;
+    border: none;
+    padding: 30px 40px;
+    cursor: pointer;
+}

@@ -1,0 +1,47 @@
+.mapbanner{
+    background: linear-gradient(0deg, #C6EAED 61.56%, rgba(198, 234, 237, 0) 100%);
+}
+.container{
+    
+    height: 808px;
+    width: 1440px;
+    position: relative;
+}
+
+.mountain-image img{
+    width: 1440px;
+height: 460px; 
+position: absolute;
+bottom: 0;
+}
+
+.red-line{
+top: 200px;
+position: absolute;
+
+}
+
+.mapbanner h1{
+padding: 0px;
+font-family: Pier Sans;
+font-size: 60px;
+font-weight: 400;
+line-height: 50px;
+letter-spacing: 0.3em;
+text-align: left;
+color: #085565;
+margin-left: 70px;
+
+
+}
+
+.mapbanner h2{
+margin: 0px 70px;
+font-family: Bellarina;
+font-size: 120px;
+font-weight: 400;
+line-height: 50px;
+color: #E7796C;
+
+}
+

@@ -1,0 +1,91 @@
+.azha-north-banner {
+  padding: 50px;
+}
+
+.azha-north-banner h1 {
+  padding: 0px;
+  text-align: left;
+  color: #188aa2;
+  font-family: Pier Sans;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 36px;
+  letter-spacing: 0.3em;
+}
+
+.azha-north-banner h2 {
+  font-family: italic;
+  font-size: 80px;
+  font-weight: 400;
+  line-height: 50px;
+  color: #fbb329;
+  margin: 0px;
+}
+
+.content {
+  display: flex;
+  direction: flex-column;
+  flex-wrap: wrap;
+  align-items: center;
+  position: relative;
+}
+
+.main-image img {
+  width: 696px;
+  height: 486px;
+}
+
+.azhanorthcontent {
+  /* width: 592px; */
+  /* height: 189px; */
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  border-radius: 0px 0px 0px 30px;
+  background-color: #fcfdf7;
+  max-width: 50%;
+}
+
+.azhanorthcontent p {
+  font-family: Pier Sans;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 25.2px;
+  margin-left: 30px;
+}
+
+.location-details {
+  position: relative;
+  top: 30px;
+  left: 50px;
+  font-family: Pier Sans;
+}
+
+.location-details h3 {
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 10.8px;
+  letter-spacing: 0.3em;
+  color: #667085;
+  margin-top: 20px;
+}
+
+.location-details ul {
+  list-style: none;
+  padding: 0;
+}
+
+.location-details ul li {
+  margin-bottom: 10px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 16.8px;
+  letter-spacing: -0.02em;
+}
+
+.location-details ul li span {
+  font-weight: bold;
+  font-size: 22px;
+  line-height: 26.4px;
+  letter-spacing: -0.02em;
+}

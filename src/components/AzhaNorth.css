@@ -1,0 +1,62 @@
+.azha-north h1 {
+  text-align: left;
+  padding: 100px 0px 0px 80px;
+  color: #188aa2;
+}
+.azha-north h2 {
+  margin: 0px;
+  font-family: Bellarina;
+  padding: 0px 0px 0px 80px;
+  font-size: 90px;
+  font-weight: 400;
+  line-height: 40px;
+  color: #fbb329;
+  /* text-align: left; */
+}
+.azha-north p {
+  font-family: Pier Sans;
+  padding: 50px 0px 0px 80px;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 28px;
+  text-align: left;
+}
+.azha-north {
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.villages-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-top: 20px;
+  padding: 80px;
+}
+
+.azhanorth--stats {
+  display: flex;
+  gap: 5px;
+  padding: 20px 0px 0px 80px;
+}
+.stat--item {
+  background-color: #188aa2;
+  width: 80px;
+  height: 32px;
+  color: white;
+}
+.stat--item p {
+  margin: 0px;
+  padding: 0px;
+  text-align: center;
+}
+#qq {
+  margin: 0px;
+  padding: 0px 0px 0px 80px;
+  font-family: Pier Sans;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 36px;
+  letter-spacing: 0.3em;
+  text-align: left;
+}

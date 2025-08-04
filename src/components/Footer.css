@@ -1,0 +1,39 @@
+.footer-container {
+    padding: 80px 100px 0px 100px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    height: 320px;
+  }
+.footer-project {
+    margin-bottom: 60px;
+  }
+  
+  .footer-copy {
+    font-size: 12px;
+    font-family: Pier Sans;
+opacity: 0.5;
+  }
+  
+  .footer-form input {
+    padding: 10px;
+    border: 1px solid white;
+    width: 400px;
+    background-color: transparent;
+  }
+  
+   button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: 1px solid white;
+    color: white;
+    font-size: 16px;
+    background-color: transparent;
+    cursor: pointer;
+    
+  }
+  .footer-form button:hover{
+    background-color: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.8);
+  }
+  

@@ -1,0 +1,36 @@
+.madhaar-container {
+    display: flex;
+    padding: 30px 150px 0px 90px;
+    justify-content: space-between;
+  }
+  
+  .madhaar-content img{
+    width: 149.64px;
+height: 39px;
+  }
+  .madhaar-text {
+    font-family: Pier Sans;
+font-size: 18px;
+font-weight: 400;
+line-height: 25.2px;
+text-align: left;
+color:#1D2939;
+  }
+  
+  .madhaar-link button{
+    width: 270px;
+    height: 48px;
+    cursor: pointer;
+    background-color: transparent;
+    border: 1px solid #98A2B3;
+    font-family: Pier Sans;
+    font-size: 16px;
+    font-weight: 700;
+    color: black;
+  }
+  .madhaar-link button:hover{
+    background-color: black;
+    color: white;
+  }
+
+  

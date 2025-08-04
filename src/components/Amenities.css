@@ -1,0 +1,154 @@
+.amenities-container {
+  width: 1440px;
+  height: 1152px;
+  position: relative;
+}
+
+.amenities-header h1 {
+  text-align: left;
+  padding: 100px 0px 0px 80px;
+  color: #188aa2;
+}
+
+.amenities-header h2 {
+  margin: 0px;
+  font-family: Bellarina;
+  padding: 0px 0px 0px 80px;
+  font-size: 90px;
+  font-weight: 400;
+  line-height: 40px;
+  color: #fbb329;
+}
+
+.amenities-header p {
+  padding: 50px 0px 0px 90px;
+  font-family: Pier Sans;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 25.2px;
+  text-align: left;
+}
+
+.amenities-header button {
+  width: 270px;
+  height: 48px;
+  margin-left: 90px;
+  color: #1d2939;
+  cursor: pointer;
+  background-color: transparent;
+  border: 1px solid #98a2b3;
+  font-family: Pier Sans;
+  font-size: 16px;
+  font-weight: 700;
+}
+.amenities-header button:hover {
+  background-color: black;
+  color: white;
+}
+
+.amenities-grid {
+  display: grid;
+  /* grid-template-columns: repeat(4, 1fr); */
+  gap: 10px;
+  margin-top: 20px;
+  /* position: absolute; */
+}
+
+.amenity-item {
+  font-size: 1rem;
+  background-color: #fcfdf7;
+  border: 1px solid #e7e8d6;
+  width: 244px;
+  height: 244px;
+  font-family: Pier Sans;
+  font-size: 26px;
+  letter-spacing: -0.02em;
+  color: #085565;
+}
+
+.amenity-item:nth-child(4) {
+  position: absolute;
+  top: 65px;
+  left: 1092px;
+}
+
+.amenity-item:nth-child(6) {
+  position: absolute;
+  top: 310px;
+  left: 1092px;
+}
+.amenity-item:nth-child(2) {
+  position: absolute;
+  top: 200px;
+  left: 847px;
+}
+
+.amenity-item:nth-child(1) {
+  position: absolute;
+  top: 300px;
+  left: 610px;
+}
+
+.amenity-item:nth-child(11) {
+  position: absolute;
+  top: 785px;
+  left: 605px;
+}
+
+.amenity-item:nth-child(13) {
+  position: absolute;
+  top: 685px;
+  left: 847px;
+}
+.amenity-item:nth-child(3) {
+  position: absolute;
+  top: 440px;
+  left: 847px;
+}
+.amenity-item:nth-child(9) {
+  position: absolute;
+  top: 550px;
+  left: 1092px;
+}
+
+.amenity-item:nth-child(5) {
+  background-image: url("../images/Rectangle\ 102.png");
+  grid-column: span 2;
+  color: white;
+  top: 540px;
+  left: 605px;
+  position: absolute;
+}
+
+.amenity-item:nth-child(8) {
+  top: 640px;
+  left: 360px;
+  position: absolute;
+}
+.amenity-item:nth-child(7) {
+  top: 640px;
+  left: 115px;
+  position: absolute;
+}
+.amenity-item:nth-child(12) {
+  top: 885px;
+  left: 360px;
+  position: absolute;
+}
+.amenity-item:nth-child(10) {
+  background-image: url("../images/Rectangle\ 105.png");
+  grid-column: span 2;
+  color: white;
+  top: 885px;
+  left: 115px;
+  position: absolute;
+}
+/* .amenity-item:nth-child(9),
+  .amenity-item:nth-child(11) {
+    grid-column: span 2;
+  } */
+
+.amenity-item img {
+  max-width: 100%;
+  border-radius: 10px;
+}
